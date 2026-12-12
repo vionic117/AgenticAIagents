@@ -1,4 +1,4 @@
-# Copyright -- Vanderbilt University, https://www.coursera.org/learn/ai-agents-python/ungradedWidget/h7dRF/using-function-calling-capabilities-with-llms
+# Copyright -- Jules White, Vanderbilt University, https://www.coursera.org/learn/ai-agents-python/ungradedWidget/h7dRF/using-function-calling-capabilities-with-llms
 #Below is the typical way to invoke function calling
 
 import json
