@@ -39,3 +39,32 @@ def prompt_llm_for_json(action_context: ActionContext, schema: dict, prompt: str
                 raise e
             print(f"Error generating response: {e}")
             print("Retrying...")
+
+#-----------------------------------------------------------------------------------------------
+# With this tool in place, we can extract structured data from any text input.
+#-----------------------------------------------------------------------------------------------
+invoice_schema = {
+    "type": "object",
+    "properties": {
+        "invoice_number": {"type": "string"},
+        "date": {"type": "string"},
+        "amount": {"type": "number"},
+        "line_items": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "description": {"type": "string"},
+                    "quantity": {"type": "number"},
+                    "unit_price": {"type": "number"}
+                }
+            }
+        }
+    }
+}
+
+extracted_data = prompt_llm_for_json(
+    action_context=context,
+    schema=invoice_schema,
+    prompt="Extract invoice details from this text: 'INVOICE #1234...'"
+)
