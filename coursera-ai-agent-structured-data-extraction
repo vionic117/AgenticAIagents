@@ -1,4 +1,4 @@
-# Copyright -- Jules White, Vanderbilt University, https://www.coursera.org/learn/ai-agents-python/ungradedWidget/h7dRF/using-function-calling-capabilitie
+# Copyright -- Jules White, Vanderbilt University, https://www.coursera.org/learn/ai-agents-architecture-python/ungradedWidget/tvQPI/ai-agent-structured-data-extraction
 @register_tool()
 def prompt_llm_for_json(action_context: ActionContext, schema: dict, prompt: str):
     """
