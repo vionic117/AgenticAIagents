@@ -1,0 +1,45 @@
+130 training prompts, 39 held out
+Rules only correct 13 wrong 0 deferred 26
+ML only correct 33 wrong 1 deferred 5
+Rules + ML correct 34 wrong 0 deferred 5
+Combined predictions before Ollama fallback
+              precision    recall  f1-score   support
+
+        apps       1.00      1.00      1.00         3
+     changes       1.00      1.00      1.00         3
+     compare       1.00      0.67      0.80         3
+         cpu       1.00      0.67      0.80         3
+        disk       1.00      1.00      1.00         3
+         gpu       1.00      1.00      1.00         3
+     history       1.00      1.00      1.00         3
+          os       1.00      0.67      0.80         3
+         ram       1.00      1.00      1.00         3
+     running       1.00      1.00      1.00         3
+      system       1.00      1.00      1.00         3
+       tools       1.00      0.67      0.80         3
+     unknown       1.00      0.67      0.80         3
+
+   micro avg       1.00      0.87      0.93        39
+   macro avg       1.00      0.87      0.92        39
+weighted avg       1.00      0.87      0.92        39
+
+Rows actual, columns predicted: ['apps', 'changes', 'compare', 'cpu', 'disk', 'gpu', 'history', 'os', 'ram', 'running', 'system', 'tools', 'unknown', 'defer']
+[[3 0 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 3 0 0 0 0 0 0 0 0 0 0 0 0]
+ [0 0 2 0 0 0 0 0 0 0 0 0 0 1]
+ [0 0 0 2 0 0 0 0 0 0 0 0 0 1]
+ [0 0 0 0 3 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 3 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 3 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 2 0 0 0 0 0 1]
+ [0 0 0 0 0 0 0 0 3 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 3 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 3 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0 0 2 0 1]
+ [0 0 0 0 0 0 0 0 0 0 0 0 2 1]
+ [0 0 0 0 0 0 0 0 0 0 0 0 0 0]]
+cpu → defer | which chip runs my desktop
+os → defer | identify the os on my pc
+tools → defer | are there any compilers on this machine
+compare → defer | compare the two most recent launches
+unknown → defer | write a poem

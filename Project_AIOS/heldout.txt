@@ -1,0 +1,13 @@
+cpu|What kind of CPU do I have?|Remind me which processor is under the hood|Which chip runs my desktop
+gpu|Hi AAVA! Can you tell me what graphics card I have?|Which video adapter am I using|Identify the GPU in my rig
+ram|How much memory does this workstation have|Show physical RAM size|What's the total memory in GiB
+disk|Do I have much storage left|Free space on my home filesystem|Check remaining disk capacity
+os|Which distro is this workstation running|Identify the OS on my PC|Tell me my Linux distribution
+system|Summarize this computer's hardware|Give me the specs of my workstation|Display the system configuration
+apps|Show me the installed applications|Enumerate desktop launchers|Which software is installed here
+running|What programs are running?|Show every active process|List the apps currently open
+tools|What development tools do I have|Are there any compilers on this machine|Which coding utilities are available
+history|Display saved startup records|Can I see previous snapshots|List my AAVA launches
+compare|Have there been any changes to my computer since the last startup?|Compare the two most recent launches|What changed from the previous session
+changes|Any launchers added this session|What changed since you started up today|Show apps removed during this run
+unknown|Start a game|Predict tomorrow's weather|Write a poem

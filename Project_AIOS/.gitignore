@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+.idea/
+*.sqlite*
+*.db*
+*.gguf
+*.safetensors
+models/
+.ollama/
+backups/
+.pytest_cache/
+.coverage
